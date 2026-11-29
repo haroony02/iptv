@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29 01:33:40",
-  "total_channels": 69,
+  "generated": "2026-11-29 09:05:48",
+  "total_channels": 70,
   "channels": [
     {
       "name": "قناة براعم",
@@ -420,6 +420,13 @@
       "category": "قنوات اطفال Kids TV",
       "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=toyoraljanahtv",
       "stream_id": "toyoraljanahtv",
+      "player_type": "youtube"
+    },
+    {
+      "name": "قناة نون",
+      "category": "قنوات اطفال Kids TV",
+      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=noonkids",
+      "stream_id": "noonkids",
       "player_type": "youtube"
     },
     {
