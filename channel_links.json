@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30 04:27:00",
-  "total_channels": 70,
+  "generated": "2026-11-30 15:58:58",
+  "total_channels": 72,
   "channels": [
     {
       "name": "قناة براعم",
@@ -304,13 +304,6 @@
       "player_type": "watchtv"
     },
     {
-      "name": "canal Algérie",
-      "category": "قنوات الجزائر",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
-      "stream_id": "algerie",
-      "player_type": "watchtv"
-    },
-    {
       "name": "قناة الجزيرة",
       "category": "قنوات قطر - الجزيرة",
       "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=aljazeerachannel",
@@ -420,6 +413,27 @@
       "category": "قنوات مصرية - CBC وON وAlNahartv",
       "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=extralivetv",
       "stream_id": "extralivetv",
+      "player_type": "youtube"
+    },
+    {
+      "name": "CBC Sofra",
+      "category": "قنوات مصرية - CBC وON وAlNahartv",
+      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=CBCSofraStream",
+      "stream_id": "CBCSofraStream",
+      "player_type": "youtube"
+    },
+    {
+      "name": "CBC Egypt",
+      "category": "قنوات مصرية - CBC وON وAlNahartv",
+      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=CBCEgypt",
+      "stream_id": "CBCEgypt",
+      "player_type": "youtube"
+    },
+    {
+      "name": "صدى البلد",
+      "category": "قنوات مصرية - CBC وON وAlNahartv",
+      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=BaladtvLive",
+      "stream_id": "BaladtvLive",
       "player_type": "youtube"
     },
     {
