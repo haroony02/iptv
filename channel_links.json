@@ -1,305 +1,305 @@
 {
-  "generated": "2026-12-14 17:53:56",
+  "generated": "2026-12-15 13:39:01",
   "total_channels": 69,
   "channels": [
     {
       "name": "قناة براعم",
       "category": "قنوات قطر - الجزيرة",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "baraem",
       "player_type": "watchtv"
     },
     {
       "name": "القرآن الكريم",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "qoran_tv",
       "player_type": "watchtv"
     },
     {
       "name": "السنة النبوية",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "sunna_tv",
       "player_type": "watchtv"
     },
     {
       "name": "الأولى السعودية",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_tv",
       "player_type": "watchtv"
     },
     {
       "name": "القناة الإخبارية",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_ekhbariya",
       "player_type": "watchtv"
     },
     {
       "name": "KSA Sports 1",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_sport",
       "player_type": "watchtv"
     },
     {
       "name": "KSA Sports 2",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_sport2",
       "player_type": "watchtv"
     },
     {
       "name": "KSA Sports 3",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_sport3",
       "player_type": "watchtv"
     },
     {
       "name": "KSA Sports 4",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_sport4",
       "player_type": "watchtv"
     },
     {
       "name": "SBC Channel",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "sbc_tv",
       "player_type": "watchtv"
     },
     {
       "name": "قناة ذكريات",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "thikrayat_tv",
       "player_type": "watchtv"
     },
     {
       "name": "السعودية الآن",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_now",
       "player_type": "watchtv"
     },
     {
       "name": "العربية الحدث",
       "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "alarabiya_alhadath",
       "player_type": "watchtv"
     },
     {
       "name": "Sharjah Sports2",
       "category": "قنوات الامارات - دبي وابوظبي",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "al_sharjah_sport2",
       "player_type": "watchtv"
     },
     {
       "name": "Sada Elbalad",
       "category": "قنوات مصرية - CBC وON وAlNahartv",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "sadaelbalad",
       "player_type": "watchtv"
     },
     {
       "name": "Sada Elbalad Drama",
       "category": "قنوات مصرية - CBC وON وAlNahartv",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "sadadrama",
       "player_type": "watchtv"
     },
     {
       "name": "dmc Live",
       "category": "قنوات مصرية - CBC وON وAlNahartv",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "dmc",
       "player_type": "watchtv"
     },
     {
       "name": "dmc Drama",
       "category": "قنوات مصرية - CBC وON وAlNahartv",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "dmc_drama",
       "player_type": "watchtv"
     },
     {
       "name": "AlHayat TV",
       "category": "قنوات مصرية - CBC وON وAlNahartv",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "alhayat",
       "player_type": "watchtv"
     },
     {
       "name": "روتانا سينما",
       "category": "قنوات روتانا Rotana Group",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "rotana_cinema",
       "player_type": "watchtv"
     },
     {
       "name": "روتانا خليجية",
       "category": "قنوات روتانا Rotana Group",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "rotana-khalijia",
       "player_type": "watchtv"
     },
     {
       "name": "روتانا كلاسيك",
       "category": "قنوات روتانا Rotana Group",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "rotana_classic",
       "player_type": "watchtv"
     },
     {
       "name": "روتانا دراما",
       "category": "قنوات روتانا Rotana Group",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "rotana_drama",
       "player_type": "watchtv"
     },
     {
       "name": "rotana kids",
       "category": "قنوات روتانا Rotana Group",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "rotana_kids",
       "player_type": "watchtv"
     },
     {
       "name": "rotana comedy",
       "category": "قنوات روتانا Rotana Group",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "rotana_comedy",
       "player_type": "watchtv"
     },
     {
       "name": "Al Rabiaa one",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "alrabiaa_one",
       "player_type": "watchtv"
     },
     {
       "name": "Al Rabiaa two",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "alrabiaa_two",
       "player_type": "watchtv"
     },
     {
       "name": "Real Madrid es",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "realmadrid_es",
       "player_type": "watchtv"
     },
     {
       "name": "Real Madrid en",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "realmadrid_en",
       "player_type": "watchtv"
     },
     {
       "name": "TRT Sport",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "trt-spor1",
       "player_type": "watchtv"
     },
     {
       "name": "Kanal Z",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "kanal-z",
       "player_type": "watchtv"
     },
     {
       "name": "NBC News",
       "category": "قنوات عربية عالمية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "nbc_news",
       "player_type": "watchtv"
     },
     {
       "name": "AfricaNews EN",
       "category": "قنوات عربية عالمية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "africanews_en",
       "player_type": "watchtv"
     },
     {
       "name": "AfricaNews FR",
       "category": "قنوات عربية عالمية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "africanews_fr",
       "player_type": "watchtv"
     },
     {
       "name": "MSNBC",
       "category": "قنوات عربية عالمية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "msnbc",
       "player_type": "watchtv"
     },
     {
       "name": "Sky TG24 [VPN-IT]",
       "category": "قنوات عربية عالمية",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "sky_tg24",
       "player_type": "watchtv"
     },
     {
       "name": "قناة المستقبل",
       "category": "قنوات لبنان",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "future",
       "player_type": "watchtv"
     },
     {
       "name": "LBC Tv",
       "category": "قنوات لبنان",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "lbc",
       "player_type": "watchtv"
     },
     {
       "name": "MTV Lebanon",
       "category": "قنوات لبنان",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "mtv_lebanon",
       "player_type": "watchtv"
     },
     {
       "name": "Otv Lebanon",
       "category": "قنوات لبنان",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "otv_lebanon",
       "player_type": "watchtv"
     },
     {
       "name": "2M TV",
       "category": "قنوات المغرب",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "maroc2",
       "player_type": "watchtv"
     },
     {
       "name": "2m journal",
       "category": "قنوات المغرب",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "2m_journal",
       "player_type": "watchtv"
     },
     {
       "name": "Nessma TV",
       "category": "قنوات تونس",
-      "stream_url": "https://raw.githubusercontent.com/gmswf/hls/main/master.m3u8",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "nessma",
       "player_type": "watchtv"
     },
