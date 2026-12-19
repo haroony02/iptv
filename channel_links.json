@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19 19:32:44",
-  "total_channels": 67,
+  "generated": "2026-12-19 22:31:34",
+  "total_channels": 69,
   "channels": [
     {
       "name": "قناة براعم",
@@ -42,6 +42,20 @@
       "category": "قنوات السعودية - SBC وMBC والرياضية",
       "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "saudi_sport",
+      "player_type": "watchtv"
+    },
+    {
+      "name": "KSA Sports 2",
+      "category": "قنوات السعودية - SBC وMBC والرياضية",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
+      "stream_id": "saudi_sport2",
+      "player_type": "watchtv"
+    },
+    {
+      "name": "KSA Sports 3",
+      "category": "قنوات السعودية - SBC وMBC والرياضية",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
+      "stream_id": "saudi_sport3",
       "player_type": "watchtv"
     },
     {
@@ -164,13 +178,6 @@
       "player_type": "watchtv"
     },
     {
-      "name": "KSA Sports 3",
-      "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
-      "stream_id": "saudi_sport3",
-      "player_type": "watchtv"
-    },
-    {
       "name": "Al Rabiaa one",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
       "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
@@ -287,6 +294,13 @@
       "category": "قنوات المغرب",
       "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "2m_journal",
+      "player_type": "watchtv"
+    },
+    {
+      "name": "Nessma TV",
+      "category": "قنوات تونس",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
+      "stream_id": "nessma",
       "player_type": "watchtv"
     },
     {
