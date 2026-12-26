@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26 10:47:30",
-  "total_channels": 74,
+  "generated": "2026-12-26 16:47:48",
+  "total_channels": 72,
   "channels": [
     {
       "name": "قناة براعم",
@@ -304,6 +304,13 @@
       "player_type": "watchtv"
     },
     {
+      "name": "canal Algérie",
+      "category": "قنوات الجزائر",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
+      "stream_id": "algerie",
+      "player_type": "watchtv"
+    },
+    {
       "name": "قناة الجزيرة",
       "category": "قنوات قطر - الجزيرة",
       "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=aljazeerachannel",
@@ -430,31 +437,10 @@
       "player_type": "youtube"
     },
     {
-      "name": "beIN News",
-      "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=bein_news",
-      "stream_id": "bein_news",
-      "player_type": "youtube"
-    },
-    {
-      "name": "beIN Sports",
-      "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=bein_sports",
-      "stream_id": "bein_sports",
-      "player_type": "youtube"
-    },
-    {
       "name": "Toyor Aljanah",
       "category": "قنوات اطفال Kids TV",
       "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=toyoraljanahtv",
       "stream_id": "toyoraljanahtv",
-      "player_type": "youtube"
-    },
-    {
-      "name": "قناة نون",
-      "category": "قنوات اطفال Kids TV",
-      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=noonkids",
-      "stream_id": "noonkids",
       "player_type": "youtube"
     },
     {
