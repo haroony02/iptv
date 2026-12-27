@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26 20:37:51",
-  "total_channels": 72,
+  "generated": "2026-12-27 00:19:26",
+  "total_channels": 68,
   "channels": [
     {
       "name": "قناة براعم",
@@ -192,13 +192,6 @@
       "player_type": "watchtv"
     },
     {
-      "name": "Real Madrid es",
-      "category": "قنوات رياضية - BeIN وSSC وغيرها",
-      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
-      "stream_id": "realmadrid_es",
-      "player_type": "watchtv"
-    },
-    {
       "name": "Real Madrid en",
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
       "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
@@ -304,13 +297,6 @@
       "player_type": "watchtv"
     },
     {
-      "name": "canal Algérie",
-      "category": "قنوات الجزائر",
-      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
-      "stream_id": "algerie",
-      "player_type": "watchtv"
-    },
-    {
       "name": "قناة الجزيرة",
       "category": "قنوات قطر - الجزيرة",
       "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=aljazeerachannel",
@@ -399,20 +385,6 @@
       "category": "قنوات السعودية - SBC وMBC والرياضية",
       "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=alwaqetv",
       "stream_id": "alwaqetv",
-      "player_type": "youtube"
-    },
-    {
-      "name": "قناة بداية الفضائية‏",
-      "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=bedayatv",
-      "stream_id": "bedayatv",
-      "player_type": "youtube"
-    },
-    {
-      "name": "قناة الصحراء",
-      "category": "قنوات السعودية - SBC وMBC والرياضية",
-      "stream_url": "https://www.elahmad.ru/tv/youtube.php?id=alsahraatv1",
-      "stream_id": "alsahraatv1",
       "player_type": "youtube"
     },
     {
