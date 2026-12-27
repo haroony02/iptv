@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27 00:19:26",
-  "total_channels": 68,
+  "generated": "2026-12-27 06:15:23",
+  "total_channels": 69,
   "channels": [
     {
       "name": "قناة براعم",
@@ -189,6 +189,13 @@
       "category": "قنوات رياضية - BeIN وSSC وغيرها",
       "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "alrabiaa_two",
+      "player_type": "watchtv"
+    },
+    {
+      "name": "Real Madrid es",
+      "category": "قنوات رياضية - BeIN وSSC وغيرها",
+      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
+      "stream_id": "realmadrid_es",
       "player_type": "watchtv"
     },
     {
