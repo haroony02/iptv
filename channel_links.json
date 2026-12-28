@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27 22:47:50",
-  "total_channels": 70,
+  "generated": "2026-12-28 02:36:01",
+  "total_channels": 69,
   "channels": [
     {
       "name": "قناة براعم",
@@ -301,13 +301,6 @@
       "category": "قنوات تونس",
       "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
       "stream_id": "nessma",
-      "player_type": "watchtv"
-    },
-    {
-      "name": "canal Algérie",
-      "category": "قنوات الجزائر",
-      "stream_url": "https://cdn.jsdelivr.net/gh/gmswf/hls@main/master.m3u8",
-      "stream_id": "algerie",
       "player_type": "watchtv"
     },
     {
